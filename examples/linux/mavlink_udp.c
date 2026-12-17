@@ -14,6 +14,7 @@
  You should have received a copy of the GNU General Public License
  along with this program.  If not, see <http://www.gnu.org/licenses/>.
  
+ SPDX-License-Identifier: GPL-3.0-or-later
  ****************************************************************************/
 /*
  This program sends some data to qgroundcontrol using the mavlink protocol.  The sent packets

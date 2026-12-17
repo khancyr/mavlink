@@ -16,8 +16,9 @@ Notes:
 * 2012-9-25 -- dagoodman
     Passing error limit into mavgen to make output cleaner.
 
-Copyright 2012 David Goodman (dagoodman@soe.ucsc.edu)
+Copyright (C) 2012 David Goodman (dagoodman@soe.ucsc.edu)
 Released under GNU GPL version 3 or later
+SPDX-License-Identifier: GPL-3.0-or-later
 
 """
 import os
