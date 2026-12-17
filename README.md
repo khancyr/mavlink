@@ -24,6 +24,8 @@ MAVLink is a very lightweight, header-only message library for communication bet
 
 The MAVLink message definition XML files in `message_definitions/` are made available under the MIT licence, as stated by the MAVLink project at https://mavlink.io/en/#license.
 
-The MAVLink generator is licensed under the terms of the Lesser General Public License (version 3) of the Free Software Foundation (LGPLv3). The C-language version of MAVLink is a header-only library which is generated as MIT-licensed code. MAVLink can therefore be used without limits in any closed-source application without publishing the source code of the closed-source application.
+The MAVLink generator, in the `pymavlink` submodule, is licensed under the terms of the Lesser General Public License version 3 or later (LGPL-3.0-or-later) of the Free Software Foundation, apart from the generator sources whose header states the General Public License version 3 or later (GPL-3.0-or-later), such as `mavgen.py` and most `mavgen_<language>.py`; pymavlink's *COPYING* describes the split. `mavgenerate.py`, its graphical front-end, and the example `examples/linux/mavlink_udp.c` are under GPL-3.0-or-later, as their headers state.
+
+The code the generator outputs, such as the C-language version of MAVLink, a header-only library, is MIT-licensed under the exception for the generator output in *COPYING*. MAVLink can therefore be used without limits in any closed-source application without publishing the source code of the closed-source application.
 
 See the *COPYING* file for more info.
