@@ -1,3 +1,7 @@
+The MAVLink message definition XML files in message_definitions/ are made
+available under the MIT licence (SPDX-License-Identifier: MIT), as stated by
+the MAVLink project at https://mavlink.io/en/#license
+
 This repository contains the generator for the MAVLink protocol. The generator itself is
 (L)GPL v3 licensed, while the generated code is subject to different licenses:
 
