@@ -6,7 +6,6 @@ This repository contains the generator for the MAVLink protocol. The generator i
 (L)GPL v3 or later licensed, as its files state, while the generated code is subject to
 different licenses:
 
-
 ========================================================================================
 
                         Exception to the (L)GPL v.3:
@@ -15,6 +14,9 @@ As an exception, if you use this Software to compile your source code and
 portions of this Software, including messages ("the generator output"), are embedded
 into the binary product as a result, you may redistribute such product and such
 product is hereby licensed under the following MIT license:
+
+Copyright (C) the ArduPilot project
+Copyright (C) the MAVLink project
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of the generated software (the "Generated Software"), to deal
